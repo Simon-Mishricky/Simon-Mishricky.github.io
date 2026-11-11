@@ -59,10 +59,13 @@ folder into any repository and adjust the paper links accordingly.
   Both hold an identical copy of the current paper, so every link ever sent opens the latest
   draft. Update all three together:
   `for f in APD_Paper.pdf EAPDFC_Paper.pdf; do cp EAPDFCR_Paper.pdf $f; done`
-- `Simon-Mishricky-CV.pdf` here is a copy of `Version 17`. Re-copy it whenever the
+- `Simon-Mishricky-CV.pdf` here is a copy of `Version 22`. Re-copy it whenever the
   LaTeX CV changes:
-  `cp "../CV/Version 17/Simon-Mishricky-CV.pdf" Simon-Mishricky-CV.pdf`
-- Drafts for the two non-JMP papers are currently "available on request" and link to
-  a mailto. Swap those for direct PDF links once the drafts are public.
+  `cp "../CV/Version 22/Simon-Mishricky-CV.pdf" Simon-Mishricky-CV.pdf`
+- *Optimal Competitive Dispersion* links to
+  `https://simon-mishricky.github.io/OCD_Paper.pdf`. Replace this file with each new
+  draft to keep the links in every CV and on the research page current.
+- *Asset Pricing with Collateral and Resale Premia* is available on request and
+  links to a mailto.
 - Optional: add an `og-image.png` (1200x630) and reference it from the `og:image`
   meta tag on each page for nicer link previews.
