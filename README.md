@@ -52,14 +52,13 @@ folder into any repository and adjust the paper links accordingly.
 
 ## Things to update before going live
 
-- The job market paper, *Price Quoting in Asset Markets* (December 2026 draft; previously subtitled *Implications for Monetary
-  Policy and Market Regulation*), links to
-  `https://simon-mishricky.github.io/EAPDFCR_Paper.pdf`. Keep that file at the repository root
-  and overwrite it with each new draft, so the link on the CV and the site never changes.
-  `APD_Paper.pdf` and `EAPDFC_Paper.pdf` are the file names used in CVs sent before the rename.
-  Both hold an identical copy of the current paper, so every link ever sent opens the latest
-  draft. Update all three together:
-  `for f in APD_Paper.pdf EAPDFC_Paper.pdf; do cp EAPDFCR_Paper.pdf $f; done`
+- The job market paper, *Price Quoting in Asset Markets* (December 2026 draft with the appendix attached,
+  built from `JMP/Paper drafts/December 2026 - Revised/PQAM_Paper.tex`), links to
+  `https://simon-mishricky.github.io/PQAM_Paper.pdf` from the site, the postdoc CV and LinkedIn.
+  `EAPDFCR_Paper.pdf`, `APD_Paper.pdf` and `EAPDFC_Paper.pdf` are the file names used in CVs sent before
+  6 Dec 2026 (and in the paper's own "most recent version" link). All four hold an identical copy of the
+  current paper, so every link ever sent opens the latest draft. Update all four together:
+  `for f in EAPDFCR_Paper.pdf APD_Paper.pdf EAPDFC_Paper.pdf; do cp PQAM_Paper.pdf $f; done`
 - `Simon-Mishricky-CV.pdf` here is a copy of `Version 22`. Re-copy it whenever the
   LaTeX CV changes:
   `cp "../CV/Version 22/Simon-Mishricky-CV.pdf" Simon-Mishricky-CV.pdf`
